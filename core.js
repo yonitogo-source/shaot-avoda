@@ -1,6 +1,6 @@
 /* שעות עבודה: שמירה, הצפנה וחישובים. אין כאן פרטים של אף אדם. */
 'use strict';
-const APP_VERSION = '1.0.0', APP_DATE = '28.12.2026';
+const APP_VERSION = '1.1.0', APP_DATE = '28.12.2026';
 const te = new TextEncoder(), td = new TextDecoder(), SC = crypto.subtle;
 const uid = () => [...crypto.getRandomValues(new Uint8Array(8))].map(b => b.toString(16).padStart(2, '0')).join('');
 const b64 = u => { u = new Uint8Array(u); let s = ''; for (let i = 0; i < u.length; i += 32768) s += String.fromCharCode(...u.subarray(i, i + 32768)); return btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); };
